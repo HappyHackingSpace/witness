@@ -9,6 +9,8 @@ Witness captures everything you see, preserves it with cryptographic integrity, 
 
 </div>
 
+English · [Kurmancî](README.kmr.md)
+
 > [!Important]
 > **This project is in active development.** Witness is a free, open-source Chrome extension for web evidence capture. No companion app, no subscription, no vendor lock-in. Everything runs locally in your browser.
 
